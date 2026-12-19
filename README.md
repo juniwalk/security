@@ -55,3 +55,7 @@ A plain list `- {role: user, resource: Web:Product, privileges: [view], allowed:
 
 - `JuniWalk\Security\ACL\Traits\RequiredAuthorized` checks `view.<action>` on the presenter resource.
 - `JuniWalk\Security\ACL\Traits\RequiredAuthorizedToken` adds token based access via `#[AllowTokenAuthorization]`.
+
+## Tests
+
+Run all tests with `composer test`, or select a suite with `composer test:unit` or `composer test:integration`.

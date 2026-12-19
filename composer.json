@@ -53,6 +53,8 @@
 
 	"scripts": {
 		"lint": "phpstan analyze",
-		"test": "tester tests/ -C"
+		"test": "tester tests/ -C",
+		"test:unit": "tester tests/Unit -C",
+		"test:integration": "tester tests/Integration -C"
 	}
 }

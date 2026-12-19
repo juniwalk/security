@@ -5,7 +5,7 @@
  * @license   MIT License
  */
 
-namespace JuniWalk\Tests\Cases;
+namespace JuniWalk\Tests\Unit;
 
 require __DIR__.'/../bootstrap.php';
 
